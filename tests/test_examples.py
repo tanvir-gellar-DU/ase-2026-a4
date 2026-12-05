@@ -27,3 +27,20 @@ def test_bangla_slice_does_not_get_worse(retriever):
     MIN = 0.90
     bangla = [q for q in load_queries("visible.jsonl") if q["slice"] == "bangla"]
     assert evaluate(retriever, bangla, k=10).recall >= MIN
+
+
+# ---- My own tests ----
+
+# D4: IIT-2026-117 replaces IIT-2026-088 only for CSE 4115. The other midterm
+# dates (e.g. CSE 4101) still live only in 088, so it must stay findable.
+# Fails with drop_superseded: true.
+def test_partly_replaced_notice_stays_findable(retriever):
+    top10 = [h["doc_id"] for h in retriever.search("CSE 4101 midterm date", user_role="student", k=10)]
+    assert "IIT-2026-088" in top10
+
+
+# D1-D3: the date slice went from 0.40 recall (baseline) to 1.00. Keep it there.
+def test_date_slice_does_not_get_worse(retriever):
+    MIN = 1.0
+    dates = [q for q in load_queries("visible.jsonl") if q["slice"] == "date"]
+    assert evaluate(retriever, dates, k=10).recall >= MIN

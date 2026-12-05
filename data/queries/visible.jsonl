@@ -48,3 +48,13 @@
 {"qid": "q048", "query": "convocation gown collection", "user_role": "student", "relevant": [], "slice": "no_answer"}
 {"qid": "q049", "query": "CSE 4115 midterm date", "user_role": "student", "relevant": ["IIT-2026-117"], "slice": "stale"}
 {"qid": "q050", "query": "BSSE semester fee amount", "user_role": "student", "relevant": ["IIT-2026-102"], "slice": "stale"}
+{"qid": "s001", "query": "can I install software on the lab computers", "user_role": "student", "relevant": ["IIT-2026-084"], "slice": "english"}
+{"qid": "s002", "query": "শীতকালীন সেমিস্টারের কোর্স নিবন্ধন কবে শেষ", "user_role": "student", "relevant": ["IIT-2026-115"], "slice": "bangla"}
+{"qid": "s003", "query": "winter semester course registration kobe sesh", "user_role": "student", "relevant": ["IIT-2026-115"], "slice": "banglish"}
+{"qid": "s004", "query": "CSE 4101 makeup class room number", "user_role": "student", "relevant": ["IIT-2026-152"], "slice": "course_code"}
+{"qid": "s005", "query": "CSE 4116 TA recruitment", "user_role": "student", "relevant": ["IIT-2026-066"], "slice": "course_code"}
+{"qid": "s006", "query": "which class is cancelled on 8 April 2026", "user_role": "student", "relevant": ["IIT-2026-029"], "slice": "date"}
+{"qid": "s007", "query": "রোবটিক্স ক্লাবের বার্ষিক অনুষ্ঠানে নিবন্ধন", "user_role": "student", "relevant": ["IIT-2026-153"], "slice": "bangla→english"}
+{"qid": "s008", "query": "5th semester final exam form fill up last date", "user_role": "student", "relevant": ["IIT-2026-056"], "slice": "english→bangla"}
+{"qid": "s009", "query": "invigilation roster for 3rd semester exam", "user_role": "faculty", "relevant": ["IIT-2026-013"], "slice": "permission"}
+{"qid": "s010", "query": "bus schedule from campus to Mirpur", "user_role": "student", "relevant": [], "slice": "no_answer"}
